@@ -1,0 +1,6 @@
+agno
+fastapi
+python-multipart
+google-generativeai
+uvicorn
+python-dotenv
